@@ -1,163 +1,51 @@
-# Tran The Hao Portfolio (Integrated README v2)
+# Hi 👋, I'm Trần Thế Hảo
 
-> This file is a ready-to-use GitHub README integrating the original
-> portfolio with a navigation layer.
+### Information Technology Student • Software Developer • System Architecture Enthusiast
 
-## 🧭 Knowledge Hub
+---
 
--   [Core Positioning](#core-positioning)
--   [Engineering Philosophy](#engineering-philosophy)
--   [Proof-Based Work](#proof-based-work)
--   [Repository Ecosystem](#repository-ecosystem)
--   [Product Development Method](#product-development-method)
--   [Strategic Collaboration Model](#strategic-collaboration-model)
--   [Current Technical Focus](#current-technical-focus)
--   [Verification Standard](#verification-standard)
--   [Knowledge Graph](#knowledge-graph)
--   [Current Stage](#current-stage)
--   [Future Integration](#future-integration)
--   [Contact](#contact)
+# 🚀 About Me
 
-------------------------------------------------------------------------
+- 🎓 Information Technology Student
+- 🏫 University of Transport Ho Chi Minh City
+- 💻 Passionate about Software Engineering, Network Security, AI, Automation
+- 📍 Ho Chi Minh City, Vietnam
+- 📫 Email: 050903tth@gmail.com
 
-## Core Positioning
+---
 
-I am an Information Technology student building practical software
-projects around web, backend, automation, databases, networking, and
-applied AI.
+# 📈 GitHub Statistics
 
-> Build systems that are understandable, testable, maintainable, and
-> useful beyond a demo.
+![Stats](https://github-readme-stats.vercel.app/api?username=050903&show_icons=true&theme=radical)
 
-------------------------------------------------------------------------
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=050903&theme=radical)
 
-## Engineering Philosophy
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=050903&layout=compact&theme=radical)
 
-``` text
-Understand
-↓
-Design
-↓
-Build
-↓
-Validate
-↓
-Measure
-↓
-Improve
-↓
-Scale
-```
+---
 
-------------------------------------------------------------------------
+# 💻 Tech Stack
 
-## Proof-Based Work
+## Frontend
 
-Keep your existing project tables here unchanged.
+<img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,jquery,javascript"/>
 
-------------------------------------------------------------------------
+## Backend
 
-## Repository Ecosystem
+<img src="https://skillicons.dev/icons?i=nodejs,django,python,c,cpp"/>
 
-``` text
-Business Systems
-    │
-    ├── Backend
-    ├── Database
-    ├── Automation
-    └── AI
-           │
-           ▼
-    Data Analytics
-           │
-           ▼
- Business Intelligence
-```
+## Database
 
-------------------------------------------------------------------------
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis"/>
 
-## Product Development Method
+## Tools
 
-``` text
-Business Problem
-→ Problem Definition
-→ Working Prototype
-→ Validation
-→ Measurement
-→ Documentation
-→ Refactor
-→ Commercialization
-→ Scale
-```
+<img src="https://skillicons.dev/icons?i=git,docker,vscode,unity,ps"/>
 
-------------------------------------------------------------------------
+---
 
-## Strategic Collaboration Model
+# 🌍 Connect
 
-``` text
-Build
-↓
-Partner Validation
-↓
-Operational Data
-↓
-Standardization
-↓
-Scale
-```
-
-------------------------------------------------------------------------
-
-## Current Technical Focus
-
-Retain your existing technology table.
-
-------------------------------------------------------------------------
-
-## Verification Standard
-
-``` text
-Presence → Proof → Validation → Improvement → Trust → Scale
-```
-
-------------------------------------------------------------------------
-
-## Knowledge Graph
-
-``` mermaid
-graph TD
-README --> Positioning
-README --> Projects
-README --> Business
-README --> Technology
-README --> Validation
-Projects --> Backend
-Projects --> Database
-Projects --> AI
-Projects --> Automation
-Business --> Scale
-Validation --> Trust
-Trust --> Scale
-```
-
-------------------------------------------------------------------------
-
-## Current Stage
-
-Validate the strongest business use case and transform it into a
-repeatable commercial model.
-
-------------------------------------------------------------------------
-
-## Future Integration
-
--   Interactive HTML Portfolio
--   Repository Knowledge Graph
--   Architecture Dashboard
--   Live Demos
-
-------------------------------------------------------------------------
-
-## Contact
-
-https://github.com/haooah01
+- GitHub: https://github.com/050903
+- LinkedIn: https://linkedin.com/in/hảo-trần-thế-507026290
+- Email: 050903tth@gmail.com
