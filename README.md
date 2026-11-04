@@ -16,11 +16,7 @@
 
 # 📈 GitHub Statistics
 
-![Stats](https://github-readme-stats.vercel.app/api?username=050903&show_icons=true&theme=radical)
-
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=050903&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=050903&layout=compact&theme=radical)
 
 ---
 
@@ -43,9 +39,3 @@
 <img src="https://skillicons.dev/icons?i=git,docker,vscode,unity,ps"/>
 
 ---
-
-# 🌍 Connect
-
-- GitHub: https://github.com/050903
-- LinkedIn: https://linkedin.com/in/hảo-trần-thế-507026290
-- Email: 050903tth@gmail.com
