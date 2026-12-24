@@ -1,16 +1,82 @@
 # Hi 👋, I'm Trần Thế Hảo
-* ### Đại ý
-Đây là một tuyên bố **miễn trừ trách nhiệm (Disclaimer)** nhằm xác lập ranh giới rõ ràng cho các dự án trên GitHub: **mọi dữ liệu trong dự án học tập đều là dữ liệu mẫu (mock/demo data) phục vụ mục đích kiểm thử kỹ thuật, không mang tính xác thực thực tế, không mạo danh bất kỳ ai và không có giá trị pháp lý.**
-### Phân tích từ Micro đến Macro
-#### 1. Cấp độ Micro (Chi tiết câu chữ & Dữ liệu)
- * **"Các số liệu thống kê nếu là dự án học tập chỉ mang tính chất tham khảo":** Phân tách rõ giữa **code/hệ thống** và **dữ liệu đầu vào**. Các con số hiển thị (biểu đồ, phần trăm, kết quả phân tích...) chỉ là dữ liệu giả lập (synthetic/dummy data) để hệ thống có cái mà hiển thị và chạy thử, không phải số liệu thực tế đã được kiểm chứng.
- * **"Chỉ tập trung vào phần chức năng vận hành":** Xác định rõ phạm vi (scope) của dự án. Người làm chỉ muốn chứng minh rằng luồng dữ liệu chạy đúng, kiến trúc hoạt động ổn định và tính năng vận hành trơn tru (functional correctness), chứ không chịu trách nhiệm về tính đúng đắn về mặt nghiệp vụ hay kinh doanh của nội dung mẫu.
-#### 2. Cấp độ Meso (Đạo đức nghề nghiệp & Truyền thông)
- * **"Không làm giả để đại diện cho bất kỳ cá nhân hay tổ chức nào":** Khẳng định sự minh bạch và thiện chí (good faith). Tác giả không cố tình ngụy tạo báo cáo, không mạo danh (impersonation) thương hiệu hay cá nhân nào để trục lợi, đánh lừa người xem, nhà tuyển dụng hoặc khách hàng. Điều này bảo vệ uy tín cá nhân của chính lập trình viên.
-#### 3. Cấp độ Macro (Quản trị rủi ro & Pháp lý)
- * **"Miễn trừ trách nhiệm nếu phát sinh":** Tạo ra một **lá chắn pháp lý (liability boundary)**. Trong môi trường mở như GitHub, bất kỳ ai cũng có thể xem, sao chép hoặc hiểu lầm dự án. Nếu một bên thứ ba tự ý lấy số liệu từ dự án học tập này để làm báo cáo, ra quyết định đầu tư hay gây thiệt hại thực tế, tác giả đã tuyên bố trước rằng mình **không có nghĩa vụ chịu trách nhiệm** về các hậu quả đó.
 
-### Information Technology Student • Software Developer • System Architecture Enthusiast
+# Disclaimer
+
+This repository may contain software implementations, sample datasets, simulated information, publicly available data, or real-world data, depending on the scope and purpose of each project.
+
+## 1. Data Accuracy and Provenance
+
+The nature, origin, accuracy, and reliability of data vary by project.
+
+- **Mock Data:** Artificial data created for development, testing, or demonstration.
+- **Synthetic Data:** Artificially generated data designed to simulate certain real-world characteristics.
+- **Public Data:** Data obtained from publicly accessible sources, subject to applicable licenses and usage conditions.
+- **Real-World Data:** Data originating from actual events, systems, organizations, or operational environments.
+- **Anonymized Data:** Data processed to remove or reduce identifiable personal information, subject to applicable privacy requirements.
+
+Any mock, demo, synthetic, or illustrative data must not be interpreted as verified real-world information.
+
+Where actual or publicly sourced data is used, its provenance, applicable licenses, usage conditions, and relevant limitations should be considered separately.
+
+## 2. Project Scope and Purpose
+
+Unless explicitly stated otherwise, the primary purpose of educational, experimental, research, or demonstration projects is to showcase:
+
+- Technical implementations and software functionality.
+- System architecture and engineering approaches.
+- Data processing and operational workflows.
+- Testing, experimentation, and proof of concept.
+
+The presence of functional software does not, by itself, establish the accuracy, completeness, or suitability of its outputs for real-world business, professional, or operational decisions.
+
+## 3. Identity and Representation
+
+Projects are not intended to impersonate, falsely represent, or imply official affiliation, endorsement, authorization, or partnership with any individual, organization, institution, or brand unless explicitly documented.
+
+Names, trademarks, logos, and other third-party materials remain subject to their respective ownership and usage rights.
+
+## 4. Third-Party Use and Responsibility
+
+Users are responsible for independently evaluating the data, software, outputs, and applicable usage conditions before relying on them.
+
+The author makes no blanket guarantee regarding the accuracy, completeness, reliability, or suitability of project materials.
+
+To the extent permitted by applicable law, the author disclaims liability for consequences arising from unauthorized, improper, or unverified use of the project.
+
+Nothing in this disclaimer excludes or limits any liability that cannot legally be excluded or limited.
+
+## 5. Licensing and Third-Party Materials
+
+Software licenses, data licenses, dependencies, APIs, datasets, and third-party resources may be governed by separate terms and conditions.
+
+Users should review the applicable licenses and permissions before copying, modifying, distributing, or using such materials.
+
+## 6. Privacy and Data Protection
+
+Projects involving personal data or potentially identifiable information must be evaluated in accordance with applicable privacy and data protection requirements.
+
+The presence of sample or anonymized data does not automatically establish compliance with all applicable legal obligations.
+
+## 7. Project-Specific Notices
+
+Individual repositories, datasets, modules, or releases may contain additional notices specifying:
+
+- Data sources and provenance.
+- Data classification and accuracy.
+- Technical limitations and known issues.
+- Licensing and usage permissions.
+- Privacy and security considerations.
+- Project-specific responsibilities and restrictions.
+
+In case of differences, the applicable project-specific documentation and legally binding terms should be considered alongside this general disclaimer.
+
+---
+
+**General Principle:** Transparency regarding data provenance, technical scope, limitations, and applicable responsibilities is essential. No project should claim more than its evidence supports.
+
+**Disclaimer Version:** 1.0  
+**Scope:** General GitHub Repository Notice
+
 
 ---
 
