@@ -1,4 +1,74 @@
-# Hi 👋, I'm Trần Thế Hảo
+<div align="center">
+
+  <h1>Hi 👋, I'm Trần Thế Hảo</h1>
+
+  <p>
+    <a href="mailto:050903tth@gmail.com">
+      <img src="https://img.shields.io/badge/Email-050903tth%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://mindmap-app.keenethics-labs.com/share/ox1dz7u3" target="_blank">
+      <img src="https://img.shields.io/badge/Mindmap-keenethics--labs.com-4A90E2?style=for-the-badge&logo=markdown&logoColor=white" alt="Mindmap" />
+    </a>
+    <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City%2C%20Vietnam-009688?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  </p>
+
+  <p>
+    <a href="https://mindmap-app.keenethics-labs.com/share/ox1dz7u3">https://mindmap-app.keenethics-labs.com/share/ox1dz7u3</a>
+  </p>
+
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Information Technology Student
+- 🏫 University of Transport Ho Chi Minh City
+- 💻 Passionate about Software Engineering, Network Security, AI, Automation
+- 📍 Ho Chi Minh City, Vietnam
+- 📫 Email: 050903tth@gmail.com
+
+---
+
+## 💻 Tech Stack
+
+<div align="center">
+
+| Category | Stack |
+| :--- | :--- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,jquery,javascript" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,django,python,c,cpp" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,docker,vscode,unity,ps" /> |
+
+</div>
+
+---
+
+## 🖼️ Overview Visuals
+
+<div align="center">
+  <img width="1061" height="708" alt="image" src="https://github.com/user-attachments/assets/497cadd8-0315-4fd2-b8a0-861bea3aae99" />
+  <br /><br />
+  <img width="1208" height="870" alt="image" src="https://github.com/user-attachments/assets/ac7543d5-11f3-4fb1-a6de-a9f7ddfaad69" />
+</div>
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=050903&theme=radical)
+
+</div>
+
+---
+
+<details>
+<summary><strong>⚖️ Disclaimer (Click to expand)</strong></summary>
+
+<br />
 
 # Disclaimer
 
@@ -77,41 +147,4 @@ In case of differences, the applicable project-specific documentation and legall
 **Disclaimer Version:** 1.0  
 **Scope:** General GitHub Repository Notice
 
-
----
-
-# 🚀 About Me
-
-- 🎓 Information Technology Student
-- 🏫 University of Transport Ho Chi Minh City
-- 💻 Passionate about Software Engineering, Network Security, AI, Automation
-- 📍 Ho Chi Minh City, Vietnam
-- 📫 Email: 050903tth@gmail.com
-
----
-
-# 📈 GitHub Statistics
-
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=050903&theme=radical)
-
----
-
-# 💻 Tech Stack
-
-## Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,jquery,javascript"/>
-
-## Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,django,python,c,cpp"/>
-
-## Database
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis"/>
-
-## Tools
-
-<img src="https://skillicons.dev/icons?i=git,docker,vscode,unity,ps"/>
-
----
+</details>
